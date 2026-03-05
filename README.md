@@ -55,18 +55,23 @@
 
 
 2. 解包游戏再提取翻译，官方提取失败可尝试全范围提取或自行使用Renpy官方sdk提取，一键提取是根据保存的正则自动提取
+<img width="2559" height="1361" alt="解包提取" src="https://github.com/user-attachments/assets/fecdd6f5-0a82-467d-83fa-440884a03fd7" />
 
 
 3. 术语处理，自动提取角色名称，并可以从预设中读取和保存
+<img width="2559" height="1362" alt="术语" src="https://github.com/user-attachments/assets/d8221675-7641-49c7-80dd-c4eb9822e03d" />
 
 
 4. 通用翻译处理，同理可以从预设中读取和保存
+<img width="2559" height="1357" alt="通用翻译处理" src="https://github.com/user-attachments/assets/e2ba0e83-7645-48e0-895c-c6b16b24a4d7" />
 
 
 5. 翻译功能，先去除冲突项，再提取句子，根据选择使用本地模型翻译或API翻译，或者读取选中文件手动导出导入翻译。最后再序列化翻译文件
+<img width="2559" height="1362" alt="翻译" src="https://github.com/user-attachments/assets/534c65d8-a9ed-47d0-9d1b-530928172c13" />
 
 
 6. 字体部分，选择对应的字体，可保存读取预设，再点击设置字体，如遇到更复杂的字体设置可直接替换源文件字体定义
+<img width="2559" height="1363" alt="字体" src="https://github.com/user-attachments/assets/229184ca-5a15-4afe-a7c3-5ce5f14271ce" />
 
 
 7. 打包，选择相应的文件打包并清理
