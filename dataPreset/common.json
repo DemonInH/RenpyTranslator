@@ -1,0 +1,1710 @@
+{
+  "Self-voicing disabled.": {
+    "new": "禁用自动发声。",
+    "use_count": 214
+  },
+  "Clipboard voicing enabled.": {
+    "new": "剪贴板朗读已启用。",
+    "use_count": 0
+  },
+  "Self-voicing enabled.": {
+    "new": "自动朗读已启用。",
+    "use_count": 0
+  },
+  "bar": {
+    "new": "栏位",
+    "use_count": 212
+  },
+  "selected": {
+    "new": "选取",
+    "use_count": 212
+  },
+  "viewport": {
+    "new": "视窗范围",
+    "use_count": 212
+  },
+  "horizontal scroll": {
+    "new": "水平滚动条",
+    "use_count": 212
+  },
+  "vertical scroll": {
+    "new": "垂直滚动条",
+    "use_count": 212
+  },
+  "activate": {
+    "new": "激活",
+    "use_count": 212
+  },
+  "deactivate": {
+    "new": "停用",
+    "use_count": 212
+  },
+  "increase": {
+    "new": "增加",
+    "use_count": 212
+  },
+  "decrease": {
+    "new": "减少",
+    "use_count": 212
+  },
+  "Font Override": {
+    "new": "字体预设值",
+    "use_count": 209
+  },
+  "Default": {
+    "new": "预设",
+    "use_count": 203
+  },
+  "DejaVu Sans": {
+    "new": "DejaVu Sans",
+    "use_count": 208
+  },
+  "Opendyslexic": {
+    "new": "Opendyslexic",
+    "use_count": 208
+  },
+  "Text Size Scaling": {
+    "new": "文字大小缩放",
+    "use_count": 209
+  },
+  "Reset": {
+    "new": "重置",
+    "use_count": 206
+  },
+  "Line Spacing Scaling": {
+    "new": "行间距缩放",
+    "use_count": 209
+  },
+  "Self-Voicing": {
+    "new": "自我发声",
+    "use_count": 208
+  },
+  "Off": {
+    "new": "关闭",
+    "use_count": 200
+  },
+  "Text-to-speech": {
+    "new": "文本转语音",
+    "use_count": 209
+  },
+  "Clipboard": {
+    "new": "剪贴板",
+    "use_count": 209
+  },
+  "Debug": {
+    "new": "调试",
+    "use_count": 208
+  },
+  "Self-Voicing Volume Drop": {
+    "new": "自我发声音量降低",
+    "use_count": 195
+  },
+  "The options on this menu are intended to improve accessibility. They may not work with all games, and some combinations of options may render the game unplayable. This is not an issue with the game or engine. For the best results when changing fonts, try to keep the text size the same as it originally was.": {
+    "new": "本菜单中的选项旨在改进易用性。它们可能不适用于所有游戏，且某些选项组合可能导致游戏无法玩。这不是与游戏或引擎有关的问题。在更改字体时，为了获得最佳效果，请尝试保持文本大小与原始大小相同。",
+    "use_count": 208
+  },
+  "Return": {
+    "new": "返回",
+    "use_count": 86
+  },
+  "{#weekday}Monday": {
+    "new": "{#weekday}周一",
+    "use_count": 214
+  },
+  "{#weekday}Tuesday": {
+    "new": "{#weekday}周二",
+    "use_count": 214
+  },
+  "{#weekday}Wednesday": {
+    "new": "{#weekday}周三",
+    "use_count": 214
+  },
+  "{#weekday}Thursday": {
+    "new": "{#weekday}周四",
+    "use_count": 214
+  },
+  "{#weekday}Friday": {
+    "new": "{#weekday}周五",
+    "use_count": 214
+  },
+  "{#weekday}Saturday": {
+    "new": "{#weekday}周六",
+    "use_count": 214
+  },
+  "{#weekday}Sunday": {
+    "new": "{#weekday}周日",
+    "use_count": 214
+  },
+  "{#weekday_short}Mon": {
+    "new": "{#weekday_short}周一",
+    "use_count": 214
+  },
+  "{#weekday_short}Tue": {
+    "new": "{#weekday_short}周二",
+    "use_count": 214
+  },
+  "{#weekday_short}Wed": {
+    "new": "{#weekday_short}周三",
+    "use_count": 214
+  },
+  "{#weekday_short}Thu": {
+    "new": "{#weekday_short}周四",
+    "use_count": 214
+  },
+  "{#weekday_short}Fri": {
+    "new": "{#weekday_short}周五",
+    "use_count": 214
+  },
+  "{#weekday_short}Sat": {
+    "new": "{#weekday_short}周六",
+    "use_count": 214
+  },
+  "{#weekday_short}Sun": {
+    "new": "{#weekday_short}周日",
+    "use_count": 214
+  },
+  "{#month}January": {
+    "new": "{#month}一月",
+    "use_count": 214
+  },
+  "{#month}February": {
+    "new": "{#month}二月",
+    "use_count": 214
+  },
+  "{#month}March": {
+    "new": "{#month}三月",
+    "use_count": 214
+  },
+  "{#month}April": {
+    "new": "{#month}四月",
+    "use_count": 214
+  },
+  "{#month}May": {
+    "new": "{#month}五月",
+    "use_count": 214
+  },
+  "{#month}June": {
+    "new": "{#month}六月",
+    "use_count": 214
+  },
+  "{#month}July": {
+    "new": "{#month}七月",
+    "use_count": 214
+  },
+  "{#month}August": {
+    "new": "{#month}八月",
+    "use_count": 214
+  },
+  "{#month}September": {
+    "new": "{#month}九月",
+    "use_count": 214
+  },
+  "{#month}October": {
+    "new": "{#month}十月",
+    "use_count": 214
+  },
+  "{#month}November": {
+    "new": "{#month}十一月",
+    "use_count": 214
+  },
+  "{#month}December": {
+    "new": "{#month}十二月",
+    "use_count": 214
+  },
+  "{#month_short}Jan": {
+    "new": "{#month_short}一月",
+    "use_count": 214
+  },
+  "{#month_short}Feb": {
+    "new": "{#month_short}二月",
+    "use_count": 214
+  },
+  "{#month_short}Mar": {
+    "new": "{#month_short}三月",
+    "use_count": 214
+  },
+  "{#month_short}Apr": {
+    "new": "{#month_short}四月",
+    "use_count": 214
+  },
+  "{#month_short}May": {
+    "new": "{#month_short}五月",
+    "use_count": 214
+  },
+  "{#month_short}Jun": {
+    "new": "{#month_short}六月",
+    "use_count": 214
+  },
+  "{#month_short}Jul": {
+    "new": "{#month_short}七月",
+    "use_count": 214
+  },
+  "{#month_short}Aug": {
+    "new": "{#month_short}八月",
+    "use_count": 214
+  },
+  "{#month_short}Sep": {
+    "new": "{#month_short}九月",
+    "use_count": 214
+  },
+  "{#month_short}Oct": {
+    "new": "{#month_short}十月",
+    "use_count": 214
+  },
+  "{#month_short}Nov": {
+    "new": "{#month_short}十一月",
+    "use_count": 214
+  },
+  "{#month_short}Dec": {
+    "new": "{#month_short}十二月",
+    "use_count": 214
+  },
+  "%b %d, %H:%M": {
+    "new": "%b %d, %H:%M",
+    "use_count": 214
+  },
+  "Save slot %s: [text]": {
+    "new": "保存存档 %s： [text]",
+    "use_count": 212
+  },
+  "Load slot %s: [text]": {
+    "new": "加载存档 %s： [text]",
+    "use_count": 212
+  },
+  "Delete slot [text]": {
+    "new": "删除存档 [text]",
+    "use_count": 212
+  },
+  "File page auto": {
+    "new": "文件页面自动",
+    "use_count": 212
+  },
+  "File page quick": {
+    "new": "文件页面快速",
+    "use_count": 212
+  },
+  "File page [text]": {
+    "new": "文件页面 [text]",
+    "use_count": 212
+  },
+  "Page {}": {
+    "new": "页 {}",
+    "use_count": 67
+  },
+  "Automatic saves": {
+    "new": "自动保存",
+    "use_count": 70
+  },
+  "Quick saves": {
+    "new": "快速保存",
+    "use_count": 69
+  },
+  "Next file page.": {
+    "new": "下一页。",
+    "use_count": 212
+  },
+  "Previous file page.": {
+    "new": "上一页。",
+    "use_count": 212
+  },
+  "Quick save complete.": {
+    "new": "快速保存完成。",
+    "use_count": 214
+  },
+  "Quick save.": {
+    "new": "快速保存。",
+    "use_count": 212
+  },
+  "Quick load.": {
+    "new": "快速加载。",
+    "use_count": 212
+  },
+  "Language [text]": {
+    "new": "语言 [text]",
+    "use_count": 212
+  },
+  "The interactive director is not enabled here.": {
+    "new": "互动导演在这里没有启用。",
+    "use_count": 213
+  },
+  "⬆": {
+    "new": "⬆",
+    "use_count": 212
+  },
+  "⬇": {
+    "new": "⬇",
+    "use_count": 212
+  },
+  "Done": {
+    "new": "完成",
+    "use_count": 212
+  },
+  "(statement)": {
+    "new": "(声明)",
+    "use_count": 213
+  },
+  "(tag)": {
+    "new": "(标签)",
+    "use_count": 213
+  },
+  "(attributes)": {
+    "new": "(属性)",
+    "use_count": 213
+  },
+  "(transform)": {
+    "new": "(转换)",
+    "use_count": 213
+  },
+  "(transition)": {
+    "new": "(过渡)",
+    "use_count": 213
+  },
+  "(channel)": {
+    "new": "(频道)",
+    "use_count": 213
+  },
+  "(filename)": {
+    "new": "(文件名)",
+    "use_count": 213
+  },
+  "Change": {
+    "new": "改变",
+    "use_count": 212
+  },
+  "Add": {
+    "new": "添加",
+    "use_count": 213
+  },
+  "Cancel": {
+    "new": "取消",
+    "use_count": 208
+  },
+  "Remove": {
+    "new": "移除",
+    "use_count": 213
+  },
+  "Statement:": {
+    "new": "声明：",
+    "use_count": 213
+  },
+  "Tag:": {
+    "new": "标签：",
+    "use_count": 213
+  },
+  "Attributes:": {
+    "new": "属性：",
+    "use_count": 213
+  },
+  "Transforms:": {
+    "new": "转换：",
+    "use_count": 213
+  },
+  "Behind:": {
+    "new": "之后：",
+    "use_count": 213
+  },
+  "Transition:": {
+    "new": "过渡：",
+    "use_count": 213
+  },
+  "Channel:": {
+    "new": "频道：",
+    "use_count": 213
+  },
+  "Audio Filename:": {
+    "new": "音频文件名：",
+    "use_count": 213
+  },
+  "Are you sure you want to delete this save?": {
+    "new": "你确定要删除这个存档吗？",
+    "use_count": 214
+  },
+  "Are you sure you want to overwrite your save?": {
+    "new": "你确定要覆盖你的存档吗？",
+    "use_count": 214
+  },
+  "Loading will lose unsaved progress.\\nAre you sure you want to do this?": {
+    "new": "加载将会丢失未保存的游戏进度。\\n你确定要做这个吗？",
+    "use_count": 214
+  },
+  "Are you sure you want to quit?": {
+    "new": "你确定要退出吗？",
+    "use_count": 212
+  },
+  "Are you sure you want to return to the main menu?\\nThis will lose unsaved progress.": {
+    "new": "你确定要返回主菜单吗？\\n这将会丢失未保存的游戏进度。",
+    "use_count": 214
+  },
+  "Are you sure you want to end the replay?": {
+    "new": "你确定想要结束回放吗？",
+    "use_count": 214
+  },
+  "Are you sure you want to begin skipping?": {
+    "new": "你确定要开始跳过吗？",
+    "use_count": 214
+  },
+  "Are you sure you want to skip to the next choice?": {
+    "new": "你确定想要跳转到下一个选择吗？",
+    "use_count": 214
+  },
+  "Are you sure you want to skip unseen dialogue to the next choice?": {
+    "new": "你确定要跳过未读对话到下一个选择吗？",
+    "use_count": 214
+  },
+  "Failed to save screenshot as %s.": {
+    "new": "未能将截图保存为 %s。",
+    "use_count": 213
+  },
+  "Saved screenshot as %s.": {
+    "new": "已将截图保存为 %s。",
+    "use_count": 214
+  },
+  "Skip Mode": {
+    "new": "跳过模式",
+    "use_count": 214
+  },
+  "This program contains free software under a number of licenses, including the MIT License and GNU Lesser General Public License. A complete list of software, including links to full source code, can be found {a=https://www.renpy.org/l/license}here{/a}.": {
+    "new": "此程序包含在多个许可证下发布的免费软件，包括MIT许可证和GNU Lesser一般公共许可证。可以找到所有软件的完整列表及其链接至源代码 {a=https://www.renpy.org/l/license}在这里{/a}。",
+    "use_count": 214
+  },
+  "display": {
+    "new": "显示",
+    "use_count": 212
+  },
+  "transitions": {
+    "new": "过渡动画",
+    "use_count": 212
+  },
+  "skip transitions": {
+    "new": "跳过过渡动画",
+    "use_count": 212
+  },
+  "video sprites": {
+    "new": "视频精灵",
+    "use_count": 212
+  },
+  "show empty window": {
+    "new": "显示空窗口",
+    "use_count": 212
+  },
+  "text speed": {
+    "new": "文本速度",
+    "use_count": 212
+  },
+  "joystick": {
+    "new": "手柄",
+    "use_count": 212
+  },
+  "joystick...": {
+    "new": "手柄...",
+    "use_count": 212
+  },
+  "skip": {
+    "new": "跳过",
+    "use_count": 212
+  },
+  "skip unseen [text]": {
+    "new": "跳过未读 [text]",
+    "use_count": 212
+  },
+  "skip unseen text": {
+    "new": "跳过未读文本",
+    "use_count": 212
+  },
+  "begin skipping": {
+    "new": "开始跳过",
+    "use_count": 212
+  },
+  "after choices": {
+    "new": "在选择之后",
+    "use_count": 212
+  },
+  "skip after choices": {
+    "new": "跳过选择",
+    "use_count": 212
+  },
+  "auto-forward time": {
+    "new": "自动快进时间",
+    "use_count": 212
+  },
+  "auto-forward": {
+    "new": "自动快进",
+    "use_count": 212
+  },
+  "Auto forward": {
+    "new": "自动快进",
+    "use_count": 212
+  },
+  "auto-forward after click": {
+    "new": "点击后自动前进",
+    "use_count": 212
+  },
+  "automatic move": {
+    "new": "自动移动",
+    "use_count": 212
+  },
+  "wait for voice": {
+    "new": "等待语音",
+    "use_count": 212
+  },
+  "voice sustain": {
+    "new": "语音持续",
+    "use_count": 212
+  },
+  "self voicing": {
+    "new": "自我朗读",
+    "use_count": 212
+  },
+  "self voicing volume drop": {
+    "new": "自我朗读音量降低",
+    "use_count": 195
+  },
+  "clipboard voicing": {
+    "new": "剪贴板朗读",
+    "use_count": 212
+  },
+  "debug voicing": {
+    "new": "调试朗读",
+    "use_count": 212
+  },
+  "emphasize audio": {
+    "new": "强调音频",
+    "use_count": 212
+  },
+  "rollback side": {
+    "new": "回滚边栏",
+    "use_count": 212
+  },
+  "gl powersave": {
+    "new": "GL省电模式",
+    "use_count": 212
+  },
+  "gl framerate": {
+    "new": "GL帧率",
+    "use_count": 212
+  },
+  "gl tearing": {
+    "new": "GL撕裂处理",
+    "use_count": 212
+  },
+  "font transform": {
+    "new": "字体变换",
+    "use_count": 209
+  },
+  "font size": {
+    "new": "字体大小",
+    "use_count": 209
+  },
+  "font line spacing": {
+    "new": "字体行间距",
+    "use_count": 209
+  },
+  "system cursor": {
+    "new": "系统光标",
+    "use_count": 195
+  },
+  "music volume": {
+    "new": "音乐音量",
+    "use_count": 212
+  },
+  "sound volume": {
+    "new": "声音音量",
+    "use_count": 212
+  },
+  "voice volume": {
+    "new": "语音音量",
+    "use_count": 212
+  },
+  "mute music": {
+    "new": "静音音乐",
+    "use_count": 212
+  },
+  "mute sound": {
+    "new": "静音声音",
+    "use_count": 212
+  },
+  "mute voice": {
+    "new": "静音语音",
+    "use_count": 212
+  },
+  "mute all": {
+    "new": "静音所有",
+    "use_count": 212
+  },
+  "Clipboard voicing enabled. Press 'shift+C' to disable.": {
+    "new": "剪贴板朗读功能已启用。按 'shift+C' 可以禁用。",
+    "use_count": 214
+  },
+  "Self-voicing would say \\\"[renpy.display.tts.last]\\\". Press 'alt+shift+V' to disable.": {
+    "new": "自动朗读会说\\\"[renpy.display.tts.last]\\\"。按 'alt+shift+V' 可以禁用。",
+    "use_count": 213
+  },
+  "Self-voicing enabled. Press 'v' to disable.": {
+    "new": "自动朗读已启用。按 'v' 可以禁用。",
+    "use_count": 214
+  },
+  "Developer Menu": {
+    "new": "开发者菜单",
+    "use_count": 53
+  },
+  "Interactive Director (D)": {
+    "new": "互动导演（D）",
+    "use_count": 52
+  },
+  "Reload Game (Shift+R)": {
+    "new": "重新加载游戏（Shift+R）",
+    "use_count": 53
+  },
+  "Console (Shift+O)": {
+    "new": "控制台（Shift+O）",
+    "use_count": 53
+  },
+  "Variable Viewer": {
+    "new": "变量查看器",
+    "use_count": 53
+  },
+  "Image Location Picker": {
+    "new": "图像位置选择器",
+    "use_count": 53
+  },
+  "Filename List": {
+    "new": "文件名列表",
+    "use_count": 53
+  },
+  "Show Image Load Log (F4)": {
+    "new": "显示图像加载日志（F4）",
+    "use_count": 51
+  },
+  "Hide Image Load Log (F4)": {
+    "new": "隐藏图像加载日志（F4）",
+    "use_count": 51
+  },
+  "Image Attributes": {
+    "new": "图像属性",
+    "use_count": 51
+  },
+  "[name] [attributes] (hidden)": {
+    "new": "[name] [attributes] (隐藏)",
+    "use_count": 51
+  },
+  "[name] [attributes]": {
+    "new": "[name] [attributes]",
+    "use_count": 51
+  },
+  "Nothing to inspect.": {
+    "new": "无需检查。",
+    "use_count": 53
+  },
+  "Hide deleted": {
+    "new": "隐藏已删除的内容",
+    "use_count": 51
+  },
+  "Show deleted": {
+    "new": "显示已删除内容",
+    "use_count": 51
+  },
+  "Return to the developer menu": {
+    "new": "返回开发者菜单",
+    "use_count": 53
+  },
+  "Rectangle: %r": {
+    "new": "矩形: %r",
+    "use_count": 53
+  },
+  "Mouse position: %r": {
+    "new": "鼠标位置: %r",
+    "use_count": 53
+  },
+  "Right-click or escape to quit.": {
+    "new": "右键点击或按下ESC退出。",
+    "use_count": 53
+  },
+  "Rectangle copied to clipboard.": {
+    "new": "矩形已复制到剪贴板。",
+    "use_count": 53
+  },
+  "Position copied to clipboard.": {
+    "new": "位置已复制到剪贴板。",
+    "use_count": 53
+  },
+  "Type to filter:": {
+    "new": "输入以筛选：",
+    "use_count": 0
+  },
+  "Textures: [tex_count] ([tex_size_mb:.1f] MB)": {
+    "new": "纹理: [tex_count] ([tex_size_mb:.1f] MB)",
+    "use_count": 51
+  },
+  "Image cache: [cache_pct:.1f]% ([cache_size_mb:.1f] MB)": {
+    "new": "图像缓存: [cache_pct:.1f}% ([cache_size_mb:.1f] MB)",
+    "use_count": 51
+  },
+  "✔": {
+    "new": "✔",
+    "use_count": 0
+  },
+  "✘": {
+    "new": "✘",
+    "use_count": 0
+  },
+  "\n{color=#cfc}✔ predicted image (good){/color}\n{color=#fcc}✘ unpredicted image (bad){/color}\n{color=#fff}Drag to move.{/color}": {
+    "new": "\n{color=#cfc}✔ 预测到的图像（好）{/color}\n{color=#fcc}✘ 未预测到的图像（差）{/color}\n{color=#fff}拖动以移动。{/color}",
+    "use_count": 0
+  },
+  "Displayable Inspector": {
+    "new": "可显示检查器",
+    "use_count": 53
+  },
+  "Size": {
+    "new": "大小",
+    "use_count": 53
+  },
+  "Style": {
+    "new": "风格",
+    "use_count": 53
+  },
+  "Location": {
+    "new": "位置",
+    "use_count": 53
+  },
+  "Inspecting Styles of [displayable_name!q]": {
+    "new": "检查 [displayable_name!q] 的样式",
+    "use_count": 53
+  },
+  "displayable:": {
+    "new": "可显示的:",
+    "use_count": 53
+  },
+  "(no properties affect the displayable)": {
+    "new": "(没有属性影响显示)",
+    "use_count": 0
+  },
+  "(default properties omitted)": {
+    "new": "(默认属性省略)",
+    "use_count": 0
+  },
+  "<repr() failed>": {
+    "new": "<repr() 失败>",
+    "use_count": 53
+  },
+  "Joystick Mapping": {
+    "new": "摇杆映射",
+    "use_count": 53
+  },
+  "Empty Slot.": {
+    "new": "空槽位。",
+    "use_count": 53
+  },
+  "a": {
+    "new": "a",
+    "use_count": 53
+  },
+  "q": {
+    "new": "q",
+    "use_count": 53
+  },
+  "Contacting App Store\\nPlease Wait...": {
+    "new": "联系App store，\\n请稍等...",
+    "use_count": 213
+  },
+  "The Ren'Py Updater is not supported on mobile devices.": {
+    "new": "Ren'Py更新器在移动设备上不受支持。",
+    "use_count": 83
+  },
+  "An error is being simulated.": {
+    "new": "一个错误正在被模拟。",
+    "use_count": 214
+  },
+  "Either this project does not support updating, or the update status file was deleted.": {
+    "new": "要么这个项目不支持更新，要么就是更新状态文件被删除了。",
+    "use_count": 214
+  },
+  "This account does not have permission to perform an update.": {
+    "new": "这个账户没有权限执行更新。",
+    "use_count": 214
+  },
+  "This account does not have permission to write the update log.": {
+    "new": "这个账户没有权限写入更新日志。",
+    "use_count": 214
+  },
+  "Could not verify update signature.": {
+    "new": "无法验证更新签名。",
+    "use_count": 214
+  },
+  "The update file was not downloaded.": {
+    "new": "未下载到更新文件。",
+    "use_count": 214
+  },
+  "The update file does not have the correct digest - it may have been corrupted.": {
+    "new": "更新文件的哈希值不正确-它可能已经损坏。",
+    "use_count": 214
+  },
+  "While unpacking {}, unknown type {}.": {
+    "new": "在解压缩{}时，遇到了未知类型{}。",
+    "use_count": 214
+  },
+  "Updater": {
+    "new": "更新器",
+    "use_count": 214
+  },
+  "An error has occured:": {
+    "new": "发生错误：",
+    "use_count": 171
+  },
+  "Checking for updates.": {
+    "new": "检查更新。",
+    "use_count": 214
+  },
+  "This program is up to date.": {
+    "new": "此程序已经是最新版本。",
+    "use_count": 214
+  },
+  "[u.version] is available. Do you want to install it?": {
+    "new": "[u.version] 可用。您想安装它吗？",
+    "use_count": 214
+  },
+  "Preparing to download the updates.": {
+    "new": "准备下载更新。",
+    "use_count": 214
+  },
+  "Downloading the updates.": {
+    "new": "正在下载更新。",
+    "use_count": 214
+  },
+  "Unpacking the updates.": {
+    "new": "解压更新。",
+    "use_count": 214
+  },
+  "Finishing up.": {
+    "new": "完成。",
+    "use_count": 214
+  },
+  "The updates have been installed. The program will restart.": {
+    "new": "已安装更新。程序将重新启动。",
+    "use_count": 214
+  },
+  "The updates have been installed.": {
+    "new": "已安装更新。",
+    "use_count": 214
+  },
+  "The updates were cancelled.": {
+    "new": "取消了更新。",
+    "use_count": 214
+  },
+  "Proceed": {
+    "new": "继续。",
+    "use_count": 212
+  },
+  "Fullscreen": {
+    "new": "全屏",
+    "use_count": 51
+  },
+  "Image [index] of [count] locked.": {
+    "new": "图片中的[index]/[count]已锁定。",
+    "use_count": 214
+  },
+  "prev": {
+    "new": "上一选项",
+    "use_count": 214
+  },
+  "next": {
+    "new": "下一选项",
+    "use_count": 214
+  },
+  "slideshow": {
+    "new": "幻灯片播放",
+    "use_count": 214
+  },
+  "Renderer": {
+    "new": "渲染器",
+    "use_count": 213
+  },
+  "Automatically Choose": {
+    "new": "自动选择",
+    "use_count": 214
+  },
+  "Force GL Renderer": {
+    "new": "强制使用GL渲染器",
+    "use_count": 152
+  },
+  "Force ANGLE Renderer": {
+    "new": "强制使用ANGLE渲染器",
+    "use_count": 152
+  },
+  "Force GLES Renderer": {
+    "new": "强制使用GLES渲染器",
+    "use_count": 152
+  },
+  "Force GL2 Renderer": {
+    "new": "强制使用GL2渲染器",
+    "use_count": 195
+  },
+  "Force ANGLE2 Renderer": {
+    "new": "强制使用ANGLE2渲染器",
+    "use_count": 195
+  },
+  "Force GLES2 Renderer": {
+    "new": "强制使用GLES2渲染器",
+    "use_count": 195
+  },
+  "Gamepad": {
+    "new": "游戏手柄",
+    "use_count": 36
+  },
+  "Enable (No Blocklist)": {
+    "new": "启用（无黑名单）",
+    "use_count": 195
+  },
+  "Enable": {
+    "new": "启用",
+    "use_count": 211
+  },
+  "Disable": {
+    "new": "禁用",
+    "use_count": 158
+  },
+  "Calibrate": {
+    "new": "校准",
+    "use_count": 34
+  },
+  "Powersave": {
+    "new": "节能模式",
+    "use_count": 213
+  },
+  "Framerate": {
+    "new": "帧率",
+    "use_count": 213
+  },
+  "Screen": {
+    "new": "屏幕",
+    "use_count": 209
+  },
+  "60": {
+    "new": "60",
+    "use_count": 212
+  },
+  "30": {
+    "new": "30",
+    "use_count": 212
+  },
+  "Tearing": {
+    "new": "出现撕裂",
+    "use_count": 213
+  },
+  "Changes will take effect the next time this program is run.": {
+    "new": "更改将应用于下一次程序运行时。",
+    "use_count": 214
+  },
+  "Quit": {
+    "new": "退出",
+    "use_count": 68
+  },
+  "Performance Warning": {
+    "new": "性能警告",
+    "use_count": 214
+  },
+  "This computer is using software rendering.": {
+    "new": "此电脑正在使用软件渲染。",
+    "use_count": 214
+  },
+  "This game requires use of GL2 that can't be initialised.": {
+    "new": "此游戏需要GL2，但无法初始化。",
+    "use_count": 195
+  },
+  "This computer has a problem displaying graphics: [problem].": {
+    "new": "这台电脑在显示图形方面存在问题：[问题]。",
+    "use_count": 214
+  },
+  "Its graphics drivers may be out of date or not operating correctly. This can lead to slow or incorrect graphics display.": {
+    "new": "其图形驱动可能已过时或运行不正常。这可能会导致图形显示缓慢或错误。",
+    "use_count": 214
+  },
+  "The {a=edit:1:log.txt}log.txt{/a} file may contain information to help you determine what is wrong with your computer.": {
+    "new": "可以参阅 log.txt 文件以获取有助于您确定电脑问题的信息。",
+    "use_count": 195
+  },
+  "More details on how to fix this can be found in the {a=[url]}documentation{/a}.": {
+    "new": "关于如何解决此问题的更多详细信息，可以在 [链接] 文档 中找到。",
+    "use_count": 195
+  },
+  "Continue, Show this warning again": {
+    "new": "继续，再次显示此警告",
+    "use_count": 214
+  },
+  "Continue, Don't show warning again": {
+    "new": "继续，不要显示此警告",
+    "use_count": 214
+  },
+  "Change render options": {
+    "new": "更改渲染选项",
+    "use_count": 195
+  },
+  "Select Gamepad to Calibrate": {
+    "new": "选择游戏手柄进行校准",
+    "use_count": 214
+  },
+  "No Gamepads Available": {
+    "new": "无可用的游戏手柄",
+    "use_count": 214
+  },
+  "Calibrating [name] ([i]/[total])": {
+    "new": "校准 [name] ([i]/[total])",
+    "use_count": 214
+  },
+  "Press or move the '[control!s]' [kind].": {
+    "new": "按下或移动 '[control!s]' [kind]。",
+    "use_count": 195
+  },
+  "Skip (A)": {
+    "new": "跳过 (A)",
+    "use_count": 214
+  },
+  "Back (B)": {
+    "new": "返回 (B)",
+    "use_count": 214
+  },
+  "Open": {
+    "new": "打开",
+    "use_count": 208
+  },
+  "Opens the traceback.txt file in a text editor.": {
+    "new": "在文本编辑器中打开traceback.txt文件。",
+    "use_count": 214
+  },
+  "Copy BBCode": {
+    "new": "复制BBCode",
+    "use_count": 210
+  },
+  "Copies the traceback.txt file to the clipboard as BBcode for forums like https://lemmasoft.renai.us/.": {
+    "new": "将traceback.txt文件以论坛格式（如https://lemmasoft.renai.us/）所需的BBcode形式复制到剪贴板。",
+    "use_count": 210
+  },
+  "Copy Markdown": {
+    "new": "复制Markdown",
+    "use_count": 210
+  },
+  "Copies the traceback.txt file to the clipboard as Markdown for Discord.": {
+    "new": "将traceback.txt文件以Discord所需的Markdown格式复制到剪贴板。",
+    "use_count": 209
+  },
+  "An exception has occurred.": {
+    "new": "出现异常。",
+    "use_count": 214
+  },
+  "Rollback": {
+    "new": "回滚",
+    "use_count": 200
+  },
+  "Attempts a roll back to a prior time, allowing you to save or choose a different choice.": {
+    "new": "尝试回滚至先前的时间，允许你保存或选择不同的选项。",
+    "use_count": 214
+  },
+  "Ignore": {
+    "new": "忽略",
+    "use_count": 209
+  },
+  "Ignores the exception, allowing you to continue.": {
+    "new": "忽略了异常，允许你继续。",
+    "use_count": 213
+  },
+  "Ignores the exception, allowing you to continue. This often leads to additional errors.": {
+    "new": "忽略了异常，允许你继续。这通常会导致更多的错误。",
+    "use_count": 214
+  },
+  "Reload": {
+    "new": "重新加载",
+    "use_count": 213
+  },
+  "Reloads the game from disk, saving and restoring game state if possible.": {
+    "new": "从磁盘重新加载游戏，并在可能的情况下保存和恢复游戏状态。",
+    "use_count": 213
+  },
+  "Console": {
+    "new": "控制台",
+    "use_count": 213
+  },
+  "Opens a console to allow debugging the problem.": {
+    "new": "打开一个控制台以允许调试问题。",
+    "use_count": 213
+  },
+  "Quits the game.": {
+    "new": "退出游戏。",
+    "use_count": 213
+  },
+  "Parsing the script failed.": {
+    "new": "解析脚本失败。",
+    "use_count": 213
+  },
+  "Opens the errors.txt file in a text editor.": {
+    "new": "在文本编辑器中打开errors.txt文件。",
+    "use_count": 20
+  },
+  "Copies the errors.txt file to the clipboard as BBcode for forums like https://lemmasoft.renai.us/.": {
+    "new": "将errors.txt文件复制到剪贴板作为论坛（如https://lemmasoft.renai.us/）上的BBcode格式。",
+    "use_count": 16
+  },
+  "Copies the errors.txt file to the clipboard as Markdown for Discord.": {
+    "new": "将errors.txt文件复制到剪贴板以供Discord使用Markdown格式。",
+    "use_count": 16
+  },
+  "High Contrast Text": {
+    "new": "高对比度文字",
+    "use_count": 195
+  },
+  "Are you sure?": {
+    "new": "你确定吗？",
+    "use_count": 213
+  },
+  "renderer menu": {
+    "new": "渲染器菜单",
+    "use_count": 195
+  },
+  "accessibility menu": {
+    "new": "无障碍菜单",
+    "use_count": 195
+  },
+  "Previous": {
+    "new": "上一项",
+    "use_count": 2
+  },
+  "Force Angle/DirectX Renderer": {
+    "new": "强制使用Angle/DirectX渲染器",
+    "use_count": 20
+  },
+  "Force OpenGL Renderer": {
+    "new": "强制使用OpenGL渲染器",
+    "use_count": 20
+  },
+  "Force Software Renderer": {
+    "new": "强制使用软件渲染器",
+    "use_count": 20
+  },
+  "NPOT": {
+    "new": "NPOT",
+    "use_count": 19
+  },
+  "This computer is not using shaders.": {
+    "new": "此电脑没有使用着色器。",
+    "use_count": 20
+  },
+  "This computer is displaying graphics slowly.": {
+    "new": "此电脑显示图像缓慢。",
+    "use_count": 20
+  },
+  "Its graphics drivers may be out of date or not operating correctly. This can lead to slow or incorrect graphics display. Updating DirectX could fix this problem.": {
+    "new": "图形驱动可能过时或调用错误。这可能导致加载图像缓慢或错误。更新DirectX应该能解决此问题。",
+    "use_count": 20
+  },
+  "Update DirectX": {
+    "new": "更新DirectX",
+    "use_count": 20
+  },
+  "Updating DirectX.": {
+    "new": "正在更新DirectX。",
+    "use_count": 20
+  },
+  "DirectX web setup has been started. It may start minimized in the taskbar. Please follow the prompts to install DirectX.": {
+    "new": "DirectX网页安装已经开始。有可能已经任务栏最小化。请按照指示安装DirectX。",
+    "use_count": 20
+  },
+  "{b}Note:{/b} Microsoft's DirectX web setup program will, by default, install the Bing toolbar. If you do not want this toolbar, uncheck the appropriate box.": {
+    "new": "{b}注意：{/b} Microsoft's DirectX网页安装程序将，默认，安装Bing工具栏。如果你不想要改工具栏，取消对应的选框。",
+    "use_count": 20
+  },
+  "When setup finishes, please click below to restart this program.": {
+    "new": "当安装完成时，请点击下方重启程序。",
+    "use_count": 20
+  },
+  "Restart": {
+    "new": "重启",
+    "use_count": 20
+  },
+  "Press or move the [control!r] [kind].": {
+    "new": "按或移动 [control!r] [kind].",
+    "use_count": 20
+  },
+  "Copy": {
+    "new": "复制",
+    "use_count": 3
+  },
+  "Copies the traceback.txt file to the clipboard.": {
+    "new": "复制the traceback.txt文件到剪切板。",
+    "use_count": 4
+  },
+  "Copies the errors.txt file to the clipboard.": {
+    "new": "复制errors.txt文件到剪切板。",
+    "use_count": 4
+  },
+  "Open [text] directory.": {
+    "new": "打开 [text] 目录。",
+    "use_count": 195
+  },
+  "audio when minimized": {
+    "new": "最小化时静音",
+    "use_count": 195
+  },
+  "main volume": {
+    "new": "主音量",
+    "use_count": 195
+  },
+  "mute main": {
+    "new": "静音主音量",
+    "use_count": 195
+  },
+  "Accessibility Menu. Use up and down arrows to navigate, and enter to activate buttons and bars.": {
+    "new": "无障碍菜单。使用向上和向下箭头导航，并输入以激活按钮和栏。",
+    "use_count": 134
+  },
+  "Click to toggle attribute, right click to toggle negative attribute.": {
+    "new": "单击可切换属性，右键单击可切换相反属性。",
+    "use_count": 164
+  },
+  "Click to set transform, right click to add to transform list.": {
+    "new": "单击设置转换，右键单击添加到转换列表。",
+    "use_count": 164
+  },
+  "Customize director.transforms to add more transforms.": {
+    "new": "自定义director.transforms以添加更多的转换。",
+    "use_count": 134
+  },
+  "Click to set, right click to add to behind list.": {
+    "new": "单击设置，右键单击添加到落后列表。",
+    "use_count": 164
+  },
+  "Click to set.": {
+    "new": "单击设置。",
+    "use_count": 134
+  },
+  "Customize director.transitions to add more transitions.": {
+    "new": "自定义director.transitions添加更多的过渡。",
+    "use_count": 134
+  },
+  "Customize director.audio_channels to add more channels.": {
+    "new": "自定义director.audio_channels添加更多通道。",
+    "use_count": 134
+  },
+  "Are you sure you want to continue where you left off?": {
+    "new": "你确定要在退出的地方继续吗?",
+    "use_count": 134
+  },
+  "This save was created on a different device. Maliciously constructed save files can harm your computer. Do you trust this save's creator and everyone who could have changed the file?": {
+    "new": "这个保存是在另一个设备上创建的。恶意构建的保存文件可能会损害您的计算机。您信任这个保存的创建者和所有可能更改文件的人吗?",
+    "use_count": 164
+  },
+  "Do you trust the device the save was created on? You should only choose yes if you are the device's sole user.": {
+    "new": "您信任创建保存的设备吗?只有当你是该设备的唯一用户时，你才应该选择yes。",
+    "use_count": 164
+  },
+  "self voicing enable": {
+    "new": "自读启用",
+    "use_count": 134
+  },
+  "self voicing disable": {
+    "new": "自读禁用",
+    "use_count": 134
+  },
+  "clipboard voicing enable": {
+    "new": "剪切板发声启用",
+    "use_count": 134
+  },
+  "clipboard voicing disable": {
+    "new": "剪切板发声禁用",
+    "use_count": 134
+  },
+  "debug voicing enable": {
+    "new": "调试语音启用",
+    "use_count": 134
+  },
+  "debug voicing disable": {
+    "new": "调试语音禁用",
+    "use_count": 134
+  },
+  "audio when unfocused": {
+    "new": "无焦点时静音",
+    "use_count": 164
+  },
+  "web cache preload": {
+    "new": "Web缓存预加载",
+    "use_count": 164
+  },
+  "voice after game menu": {
+    "new": "游戏菜单后发声",
+    "use_count": 164
+  },
+  "restore window position": {
+    "new": "恢复窗口位置",
+    "use_count": 134
+  },
+  "Speech Bubble Editor": {
+    "new": "语音泡泡编辑器",
+    "use_count": 164
+  },
+  "(hide)": {
+    "new": "(隐藏)",
+    "use_count": 164
+  },
+  "(clear retained bubbles)": {
+    "new": "(清除残留气泡)",
+    "use_count": 134
+  },
+  "Sync downloaded.": {
+    "new": "下载同步。",
+    "use_count": 164
+  },
+  "Could not connect to the Ren'Py Sync server.": {
+    "new": "无法连接到Ren'Py同步服务器。",
+    "use_count": 164
+  },
+  "The Ren'Py Sync server timed out.": {
+    "new": "Ren'Py Sync服务器超时。",
+    "use_count": 164
+  },
+  "An unknown error occurred while connecting to the Ren'Py Sync server.": {
+    "new": "在连接到Ren'Py Sync服务器时发生未知错误。",
+    "use_count": 164
+  },
+  "The Ren'Py Sync server does not have a copy of this sync. The sync ID may be invalid, or it may have timed out.": {
+    "new": "Ren'Py Sync服务器没有此同步的副本。同步ID可能无效，或者已超时。",
+    "use_count": 164
+  },
+  "Please enter the sync ID you generated.\\nNever enter a sync ID you didn't create yourself.": {
+    "new": "请输入您生成的同步ID。\\n永远不要输入不是你自己创建的同步ID。",
+    "use_count": 164
+  },
+  "The sync ID is not in the correct format.": {
+    "new": "同步ID格式不正确。",
+    "use_count": 164
+  },
+  "The sync could not be decrypted.": {
+    "new": "无法解密同步。",
+    "use_count": 164
+  },
+  "The sync belongs to a different game.": {
+    "new": "同步属于另一个游戏。",
+    "use_count": 164
+  },
+  "The sync contains a file with an invalid name.": {
+    "new": "同步包含一个名称无效的文件。",
+    "use_count": 164
+  },
+  "This will upload your saves to the {a=https://sync.renpy.org}Ren'Py Sync Server{/a}.\\nDo you want to continue?": {
+    "new": "这将把您的保存文件上传到{a=https://sync.renpy.org}Ren'Py同步服务器{/a}。\\n你想继续吗?",
+    "use_count": 164
+  },
+  "Yes": {
+    "new": "是",
+    "use_count": 45
+  },
+  "No": {
+    "new": "否",
+    "use_count": 43
+  },
+  "Enter Sync ID": {
+    "new": "输入同步ID",
+    "use_count": 164
+  },
+  "This will contact the {a=https://sync.renpy.org}Ren'Py Sync Server{/a}.": {
+    "new": "这将与{a=https://sync.renpy.org}Ren'Py同步服务器{/a}联系。",
+    "use_count": 164
+  },
+  "Sync Success": {
+    "new": "同步成功",
+    "use_count": 164
+  },
+  "The Sync ID is:": {
+    "new": "同步ID为:",
+    "use_count": 164
+  },
+  "You can use this ID to download your save on another device.\\nThis sync will expire in an hour.\\nRen'Py Sync is supported by {a=https://www.renpy.org/sponsors.html}Ren'Py's Sponsors{/a}.": {
+    "new": "您可以使用此ID在另一台设备上下载您的保存。\\n此同步将在一小时后过期。\\nRen'Py同步由{a=https://www.renpy.org/sponsors.html}Ren'Py的赞助商{/a}支持。",
+    "use_count": 163
+  },
+  "Continue": {
+    "new": "继续",
+    "use_count": 160
+  },
+  "Sync Error": {
+    "new": "同步错误",
+    "use_count": 164
+  },
+  "No update methods found.": {
+    "new": "没有找到更新方法。",
+    "use_count": 134
+  },
+  "Could not download file list:": {
+    "new": "无法下载文件列表:",
+    "use_count": 0
+  },
+  "File list digest does not match.": {
+    "new": "文件列表摘要不匹配。",
+    "use_count": 134
+  },
+  "Preparing to download the game data.": {
+    "new": "准备下载游戏数据。",
+    "use_count": 134
+  },
+  "Downloading the game data.": {
+    "new": "下载游戏数据正在。",
+    "use_count": 134
+  },
+  "The game data has been downloaded.": {
+    "new": "已下载游戏数据。",
+    "use_count": 134
+  },
+  "An error occured when trying to download game data:": {
+    "new": "下载游戏数据时出现错误:",
+    "use_count": 91
+  },
+  "This game cannot be run until the game data has been downloaded.": {
+    "new": "在下载完游戏数据之前，此游戏无法运行。",
+    "use_count": 134
+  },
+  "Retry": {
+    "new": "重试",
+    "use_count": 133
+  },
+  "%(version)s console, originally by Shiz, C, and delta.\\n": {
+    "new": "%(version)的控制台，Shiz, C和delta原创。\\n",
+    "use_count": 1
+  },
+  "Press <esc> to exit console. Type help for help.\\n": {
+    "new": "按<esc>退出控制台。输入help寻求帮助。\\n",
+    "use_count": 1
+  },
+  "Ren'Py script enabled.": {
+    "new": "Ren'Py脚本已启用。",
+    "use_count": 1
+  },
+  "Ren'Py script disabled.": {
+    "new": "Ren'Py脚本已禁用。",
+    "use_count": 1
+  },
+  "help: show this help": {
+    "new": "帮助:显示这个帮助",
+    "use_count": 1
+  },
+  "commands:\\n": {
+    "new": "命令:\\n",
+    "use_count": 1
+  },
+  "<renpy script statement>: run the statement\\n": {
+    "new": "<renpy script statement>: 运行指令\\n",
+    "use_count": 0
+  },
+  "<python expression or statement>: run the expression or statement": {
+    "new": "<python expression or statement>: 运行表达式或指令",
+    "use_count": 0
+  },
+  "clear: clear the console history": {
+    "new": "clear:清除控制台历史记录",
+    "use_count": 1
+  },
+  "exit: exit the console": {
+    "new": "exit:退出控制台",
+    "use_count": 1
+  },
+  "load <slot>: loads the game from slot": {
+    "new": "load <slot>:从栏位加载游戏",
+    "use_count": 1
+  },
+  "save <slot>: saves the game in slot": {
+    "new": "save <slot>:将游戏保存在栏位中",
+    "use_count": 1
+  },
+  "reload: reloads the game, refreshing the scripts": {
+    "new": "reload:重新加载游戏，刷新脚本",
+    "use_count": 1
+  },
+  "watch <expression>: watch a python expression": {
+    "new": "watch <expression>:观察python表达式",
+    "use_count": 1
+  },
+  "unwatch <expression>: stop watching an expression": {
+    "new": "unwatch <expression>:停止监视表达式",
+    "use_count": 1
+  },
+  "unwatchall: stop watching all expressions": {
+    "new": "unwatchall:停止监视所有表达式",
+    "use_count": 1
+  },
+  "jump <label>: jumps to label": {
+    "new": "jump <label>:跳转到标签",
+    "use_count": 1
+  },
+  "Graphics Acceleration": {
+    "new": "图形加速",
+    "use_count": 1
+  },
+  "Are you sure you want to skip to unseen dialogue or the next choice?": {
+    "new": "你确定要跳过未读文本或者下一个选项?",
+    "use_count": 0
+  },
+  "Fast Skip Mode": {
+    "new": "快速跳过模式",
+    "use_count": 1
+  },
+  "Theme Test": {
+    "new": "测试主题",
+    "use_count": 1
+  },
+  "Show Image Load Log": {
+    "new": "显示图像加载日志",
+    "use_count": 2
+  },
+  "Hide Image Load Log": {
+    "new": "隐藏图像加载日志",
+    "use_count": 2
+  },
+  "No variables have changed since the game started.": {
+    "new": "游戏开始后没有任何变量改变。",
+    "use_count": 0
+  },
+  "Open Traceback": {
+    "new": "打开回溯",
+    "use_count": 1
+  },
+  "Open Parse Errors": {
+    "new": "打开解析错误",
+    "use_count": 1
+  },
+  "Self-voicing support is limited when using a touch screen.": {
+    "new": "使用触摸屏时，自动语音支持功能受限",
+    "use_count": 115
+  },
+  "Translation identifier: [identifier]": {
+    "new": "翻译标识符：[identifier]",
+    "use_count": 106
+  },
+  "translates [tl.filename]:[tl.linenumber]": {
+    "new": "翻译 [tl.filename]:[tl.linenumber]",
+    "use_count": 0
+  },
+  "\\n{color=#fff}Copied to clipboard.{/color}": {
+    "new": "\\n{color=#fff}已复制到剪贴板{/color}",
+    "use_count": 106
+  },
+  "Clipboard voicing enabled. ": {
+    "new": "启用剪贴板发声。",
+    "use_count": 214
+  },
+  "Self-voicing enabled. ": {
+    "new": "启用自动发声。 ",
+    "use_count": 214
+  },
+  "Type to filter: ": {
+    "new": "输入以过滤: ",
+    "use_count": 52
+  },
+  "✔ ": {
+    "new": "✔ ",
+    "use_count": 52
+  },
+  "✘ ": {
+    "new": "✘ ",
+    "use_count": 52
+  },
+  "        (no properties affect the displayable)": {
+    "new": "        (没有属性影响显示)",
+    "use_count": 53
+  },
+  "        (default properties omitted)": {
+    "new": "        (默认属性省略)",
+    "use_count": 53
+  },
+  " translates [tl.filename]:[tl.linenumber]": {
+    "new": " translates [tl.filename]:[tl.linenumber]",
+    "use_count": 106
+  },
+  "Could not download file list: ": {
+    "new": "无法下载文件列表: ",
+    "use_count": 134
+  },
+  "Click to play the video.": {
+    "new": "点击播放视频",
+    "use_count": 44
+  },
+  "Mono Audio": {
+    "new": "单声道音频",
+    "use_count": 44
+  },
+  "Kerning": {
+    "new": "字距调整",
+    "use_count": 44
+  },
+  "Self-Voicing and Audio": {
+    "new": "自动语音与音频",
+    "use_count": 44
+  },
+  "Text": {
+    "new": "文本",
+    "use_count": 44
+  },
+  "font kerning": {
+    "new": "字体字距",
+    "use_count": 44
+  },
+  "An error has occurred:": {
+    "new": "发生错误：",
+    "use_count": 45
+  },
+  "An error occurred when trying to download game data:": {
+    "new": "尝试下载游戏数据时发生错误：",
+    "use_count": 45
+  },
+  "Voice Volume": {
+    "new": "语音音量",
+    "use_count": 72
+  },
+  "high contrast text": {
+    "new": "高对比度文字",
+    "use_count": 193
+  },
+  "reset": {
+    "new": "重置",
+    "use_count": 132
+  },
+  "return": {
+    "new": "返回",
+    "use_count": 212
+  },
+  "mono audio": {
+    "new": "单声道音频",
+    "use_count": 43
+  },
+  "Next": {
+    "new": "下一项",
+    "use_count": 1
+  },
+  "\\n{color=#cfc}✔ predicted image (good){/color}\\n{color=#fcc}✘ unpredicted image (bad){/color}\\n{color=#fff}Drag to move.{/color}": {
+    "new": "???",
+    "use_count": 50
+  },
+  " <renpy script statement>: run the statement\\n": {
+    "new": " <renpy script statement>: run the statement\\n",
+    "use_count": 0
+  },
+  " <python expression or statement>: run the expression or statement": {
+    "new": " <python expression or statement>: run the expression or statement",
+    "use_count": 0
+  },
+  "A Ren'Py Game": {
+    "new": "一个Ren'Py游戏",
+    "use_count": 0
+  },
+  "Copy to Clipboard": {
+    "new": "复制到剪切板",
+    "use_count": 0
+  },
+  "Show Texture Size": {
+    "new": "显示材质大小",
+    "use_count": 0
+  },
+  "Hide Texture size": {
+    "new": "隐藏材质大小",
+    "use_count": 0
+  },
+  "{size_mb:,.1f} MB in {count} textures.": {
+    "new": "{size_mb:,.1f} MB in {count} textures.",
+    "use_count": 0
+  }
+}

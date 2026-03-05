@@ -1,0 +1,86 @@
+{
+  "^(?:[^\\[\\{]|\\[[^]]*\\]|\\{[^}]*\\})*[a-zA-Z]": {
+    "comment": "匹配不包含在[]和{}内的英文字符",
+    "auto_extract": false
+  },
+  "\\btext\\s*\"((?:[^\"\\\\]|\\\\.)*)\"": {
+    "comment": "抽取text \"XXX\"格式的字符串",
+    "auto_extract": true
+  },
+  "\\btextbutton\\s*\"((?:[^\"\\\\]|\\\\.)*)\"": {
+    "comment": "抽取textbutton \"XXX\"格式的字符串",
+    "auto_extract": true
+  },
+  "\\brenpy.input\\(\"((?:\\\\\"|[^\"])*)\"": {
+    "comment": "抽取renpy.input(\"XXXX\")格式的字符串",
+    "auto_extract": true
+  },
+  "\\brenpy\\.notify\\s*\\(\\s*\"((?:[^\"\\\\]|\\\\.)*)\"\\s*\\)": {
+    "comment": "抽取renpy.notify(\"XXXX\")格式的字符串",
+    "auto_extract": true
+  },
+  "\\btooltip\\s*\"((?:[^\"\\\\]|\\\\.)*)\"": {
+    "comment": "抽取tooltip \"XXX\"格式的字符串",
+    "auto_extract": true
+  },
+  "ReplayItem\\(\\s*\\[.*?\\]\\s*,\\s*\".*?\"\\s*,\\s*\"(.*?)\"\\s*\\)": {
+    "comment": "《罪恶之夏》画廊额外提取",
+    "auto_extract": false
+  },
+  "[а-яА-ЯёЁ]": {
+    "comment": "匹配俄语字符",
+    "auto_extract": false
+  },
+  "[\\u0E00-\\u0E7F]": {
+    "comment": "匹配泰语字符",
+    "auto_extract": false
+  },
+  "\\$ NotifyNewNote\\([^,]+,\\s*[^,]+,\\s*\"([^\"]+)\"\\)": {
+    "comment": "《一切最终都会变得无聊》额外提取",
+    "auto_extract": false
+  },
+  "episode_title\\(\"([^\"]*)\",\".*?\"\\)": {
+    "comment": "《她是我的珍宝》 提取每章转场",
+    "auto_extract": false
+  },
+  "episode_title\\(\".*?\",\"([^\"]*)\"\\)": {
+    "comment": "《她是我的珍宝》 提取每章转场",
+    "auto_extract": false
+  },
+  "[\\u3040-\\u309F\\u30A0-\\u30FF]": {
+    "comment": "匹配日语字符",
+    "auto_extract": false
+  },
+  "call reply_message\\(\"([^\"]+)\"\\)": {
+    "comment": "《Heart Problems》手机短信提取",
+    "auto_extract": false
+  },
+  "call (?:message|message_start)\\s*\\(\\s*[^,)]+\\s*,\\s*\"([^\"]+)\"\\s*\\)": {
+    "comment": "《Heart Problems》手机短信提取",
+    "auto_extract": false
+  },
+  "phone send \"[^\"]+\"\\s+[^\"]+\\s+\"([^\"]+)\"$": {
+    "comment": "《Family Faring》手机短信提取",
+    "auto_extract": false
+  },
+  "\\$?\\s*MessageCommit\\(\\s*[^,]+?\\s*,\\s*\"([^\"]*)\"\\s*\\)": {
+    "comment": "《Studio Hearts》手机短信提取",
+    "auto_extract": false
+  },
+  "\\$?\\s*StreamAdd\\(\\s*[^,]+?\\s*,\\s*[^,]+?\\s*,\\s*\"([^\"\\\\]*(?:\\\\.[^\"\\\\]*)*)\"\\s*\\)": {
+    "comment": "《Studio Hearts》直播消息提取",
+    "auto_extract": false
+  },
+  "\\s*\\$?\\s*\\w*_MessageList\\.append\\(\\[\\s*[^,]+?\\s*,\\s*\"([^\"\\\\]*(?:\\\\.[^\"\\\\]*)*)\"\\s*.*?\\]\\s*\\)": {
+    "comment": "《Studio Hearts》过往手机短信提取",
+    "auto_extract": false
+  },
+  "show expression Text\\(\\s*\"([^\"\\\\]*(?:\\\\.[^\"\\\\]*)*)\"\\s*,?.*?\\)": {
+    "comment": "《Studio Hearts》旁白文本提取",
+    "auto_extract": false
+  },
+  "\\blabel\\s*\"((?:[^\"\\\\]|\\\\.)*)\"": {
+    "comment": "抽取label \"XXX\"格式的字符串",
+    "auto_extract": true
+  }
+}

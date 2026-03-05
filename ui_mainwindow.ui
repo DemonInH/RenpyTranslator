@@ -1,0 +1,1363 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>MainWindow</class>
+ <widget class="QMainWindow" name="MainWindow">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>1401</width>
+    <height>718</height>
+   </rect>
+  </property>
+  <property name="sizePolicy">
+   <sizepolicy hsizetype="Preferred" vsizetype="Preferred">
+    <horstretch>0</horstretch>
+    <verstretch>0</verstretch>
+   </sizepolicy>
+  </property>
+  <property name="mouseTracking">
+   <bool>false</bool>
+  </property>
+  <property name="windowTitle">
+   <string>Renpy翻译工具</string>
+  </property>
+  <property name="tabShape">
+   <enum>QTabWidget::Triangular</enum>
+  </property>
+  <widget class="QWidget" name="centralwidget">
+   <property name="sizePolicy">
+    <sizepolicy hsizetype="Expanding" vsizetype="Expanding">
+     <horstretch>0</horstretch>
+     <verstretch>0</verstretch>
+    </sizepolicy>
+   </property>
+   <property name="minimumSize">
+    <size>
+     <width>800</width>
+     <height>578</height>
+    </size>
+   </property>
+   <property name="baseSize">
+    <size>
+     <width>0</width>
+     <height>0</height>
+    </size>
+   </property>
+   <property name="autoFillBackground">
+    <bool>false</bool>
+   </property>
+   <layout class="QVBoxLayout" name="verticalLayout_3">
+    <item>
+     <layout class="QVBoxLayout" name="verticalLayout">
+      <item>
+       <layout class="QFormLayout" name="formLayout">
+        <property name="horizontalSpacing">
+         <number>6</number>
+        </property>
+        <property name="verticalSpacing">
+         <number>6</number>
+        </property>
+        <item row="0" column="0">
+         <widget class="QLabel" name="game_path">
+          <property name="text">
+           <string>游戏路径</string>
+          </property>
+          <property name="alignment">
+           <set>Qt::AlignLeading|Qt::AlignLeft|Qt::AlignVCenter</set>
+          </property>
+         </widget>
+        </item>
+        <item row="0" column="1">
+         <layout class="QHBoxLayout" name="horizontalLayout">
+          <item>
+           <widget class="QLineEdit" name="game_exe_edit"/>
+          </item>
+          <item>
+           <widget class="QPushButton" name="game_exe_select_btn">
+            <property name="text">
+             <string>选择目录</string>
+            </property>
+            <property name="autoDefault">
+             <bool>false</bool>
+            </property>
+            <property name="default">
+             <bool>false</bool>
+            </property>
+            <property name="flat">
+             <bool>false</bool>
+            </property>
+           </widget>
+          </item>
+         </layout>
+        </item>
+        <item row="1" column="0">
+         <widget class="QLabel" name="translate_name">
+          <property name="text">
+           <string>翻译目录名称</string>
+          </property>
+         </widget>
+        </item>
+        <item row="1" column="1">
+         <widget class="QLineEdit" name="translate_name_edit">
+          <property name="text">
+           <string/>
+          </property>
+          <property name="placeholderText">
+           <string>chinese</string>
+          </property>
+         </widget>
+        </item>
+        <item row="2" column="0">
+         <widget class="QLabel" name="prev_translate_path">
+          <property name="text">
+           <string>已翻译路径</string>
+          </property>
+         </widget>
+        </item>
+        <item row="2" column="1">
+         <layout class="QHBoxLayout" name="horizontalLayout_10">
+          <item>
+           <widget class="QLineEdit" name="prev_translate_path_edit"/>
+          </item>
+          <item>
+           <widget class="QCheckBox" name="enable_mark_checkbox">
+            <property name="toolTip">
+             <string>是否启用翻译时添加AI翻译标志</string>
+            </property>
+            <property name="text">
+             <string>启用标记</string>
+            </property>
+           </widget>
+          </item>
+         </layout>
+        </item>
+       </layout>
+      </item>
+      <item>
+       <widget class="QTabWidget" name="tabWidget">
+        <property name="mouseTracking">
+         <bool>false</bool>
+        </property>
+        <property name="currentIndex">
+         <number>0</number>
+        </property>
+        <widget class="QWidget" name="unpack_extract">
+         <property name="toolTip">
+          <string>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;br/&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</string>
+         </property>
+         <attribute name="title">
+          <string>解包与提取</string>
+         </attribute>
+         <layout class="QVBoxLayout" name="verticalLayout_12">
+          <item>
+           <layout class="QHBoxLayout" name="horizontalLayout_14">
+            <item>
+             <widget class="QCheckBox" name="extract_all_checkBox">
+              <property name="toolTip">
+               <string>选中时解包所有文件，否则只解包rpy和rpyc文件</string>
+              </property>
+              <property name="text">
+               <string>解包所有</string>
+              </property>
+             </widget>
+            </item>
+            <item>
+             <widget class="QPushButton" name="unpack_btn">
+              <property name="toolTip">
+               <string>解包rpa，反编译rpyc</string>
+              </property>
+              <property name="text">
+               <string>解包</string>
+              </property>
+             </widget>
+            </item>
+            <item>
+             <widget class="QPushButton" name="official_extract_btn">
+              <property name="toolTip">
+               <string>执行官方提取</string>
+              </property>
+              <property name="text">
+               <string>官方提取</string>
+              </property>
+             </widget>
+            </item>
+            <item>
+             <widget class="QLabel" name="extract_regex_label">
+              <property name="text">
+               <string>正则表达式</string>
+              </property>
+             </widget>
+            </item>
+            <item>
+             <widget class="QLineEdit" name="extract_regex_edit"/>
+            </item>
+            <item>
+             <widget class="QPushButton" name="extract_btn">
+              <property name="toolTip">
+               <string>根据输入的正则表达式提取</string>
+              </property>
+              <property name="text">
+               <string>提取</string>
+              </property>
+             </widget>
+            </item>
+            <item>
+             <widget class="QPushButton" name="extract_auto_btn">
+              <property name="toolTip">
+               <string>根据保存的选中自动提取的正则提取</string>
+              </property>
+              <property name="text">
+               <string>一键提取</string>
+              </property>
+             </widget>
+            </item>
+            <item>
+             <widget class="QCheckBox" name="custom_extract_checkBox">
+              <property name="toolTip">
+               <string>选中后将提取单引号包裹的字符串</string>
+              </property>
+              <property name="text">
+               <string>单引号</string>
+              </property>
+             </widget>
+            </item>
+            <item>
+             <widget class="QPushButton" name="custom_extract_btn">
+              <property name="toolTip">
+               <string>提取全部字符串，按照设置中的规则排除</string>
+              </property>
+              <property name="text">
+               <string>全范围提取</string>
+              </property>
+             </widget>
+            </item>
+            <item>
+             <widget class="QPushButton" name="extract_select_all_btn">
+              <property name="text">
+               <string>全选</string>
+              </property>
+             </widget>
+            </item>
+            <item>
+             <widget class="QPushButton" name="extract_reverse_btn">
+              <property name="text">
+               <string>反选</string>
+              </property>
+             </widget>
+            </item>
+            <item>
+             <widget class="QLabel" name="extract_save_name_label">
+              <property name="text">
+               <string>保存文件名</string>
+              </property>
+             </widget>
+            </item>
+            <item>
+             <widget class="QLineEdit" name="extract_save_name_edit">
+              <property name="toolTip">
+               <string>保存的文件名，不需要加rpy后缀</string>
+              </property>
+              <property name="placeholderText">
+               <string>Addition</string>
+              </property>
+             </widget>
+            </item>
+            <item>
+             <widget class="QCheckBox" name="custom_save_checkBox">
+              <property name="toolTip">
+               <string>是否根据来源分别保存</string>
+              </property>
+              <property name="text">
+               <string>单独保存</string>
+              </property>
+             </widget>
+            </item>
+            <item>
+             <widget class="QPushButton" name="extract_save_btn">
+              <property name="toolTip">
+               <string>将选中的项保存到指定的文件中</string>
+              </property>
+              <property name="text">
+               <string>保存</string>
+              </property>
+             </widget>
+            </item>
+           </layout>
+          </item>
+          <item>
+           <layout class="QHBoxLayout" name="horizontalLayout_15">
+            <item>
+             <widget class="QLabel" name="extract_file_label">
+              <property name="text">
+               <string>指定文件路径</string>
+              </property>
+             </widget>
+            </item>
+            <item>
+             <widget class="QLineEdit" name="extract_file_edit">
+              <property name="toolTip">
+               <string>如果指定rpy文件则只从该文件中提取</string>
+              </property>
+             </widget>
+            </item>
+           </layout>
+          </item>
+          <item>
+           <widget class="QTableView" name="extract_view"/>
+          </item>
+         </layout>
+        </widget>
+        <widget class="QWidget" name="character_name">
+         <attribute name="title">
+          <string>角色名称处理</string>
+         </attribute>
+         <layout class="QVBoxLayout" name="verticalLayout_2">
+          <item>
+           <layout class="QHBoxLayout" name="horizontalLayout_3">
+            <item>
+             <widget class="QPushButton" name="read_character_name_btn">
+              <property name="toolTip">
+               <string>读取游戏目录中的角色名称</string>
+              </property>
+              <property name="statusTip">
+               <string/>
+              </property>
+              <property name="whatsThis">
+               <string/>
+              </property>
+              <property name="text">
+               <string>读取角色名称</string>
+              </property>
+             </widget>
+            </item>
+            <item>
+             <widget class="QPushButton" name="cname_add_btn">
+              <property name="toolTip">
+               <string>新增一行翻译</string>
+              </property>
+              <property name="text">
+               <string>添加</string>
+              </property>
+             </widget>
+            </item>
+            <item>
+             <widget class="QPushButton" name="cname_delete_btn">
+              <property name="toolTip">
+               <string>删除选中的翻译</string>
+              </property>
+              <property name="text">
+               <string>删除</string>
+              </property>
+             </widget>
+            </item>
+            <item>
+             <widget class="QPushButton" name="cname_query_btn">
+              <property name="toolTip">
+               <string>从JSON中读取选中的角色名称翻译</string>
+              </property>
+              <property name="text">
+               <string>读取翻译</string>
+              </property>
+             </widget>
+            </item>
+            <item>
+             <widget class="QPushButton" name="cname_export_btn">
+              <property name="toolTip">
+               <string>将未翻译的名称导出为大模型对话文本</string>
+              </property>
+              <property name="whatsThis">
+               <string/>
+              </property>
+              <property name="text">
+               <string>导出</string>
+              </property>
+             </widget>
+            </item>
+            <item>
+             <widget class="QPushButton" name="cname_import_btn">
+              <property name="toolTip">
+               <string>读取粘贴板的JSON文本导入名称</string>
+              </property>
+              <property name="text">
+               <string>导入</string>
+              </property>
+             </widget>
+            </item>
+            <item>
+             <widget class="QPushButton" name="cname_insert_btn">
+              <property name="toolTip">
+               <string>将选中的角色名称翻译存入JSON文件</string>
+              </property>
+              <property name="text">
+               <string>存入翻译</string>
+              </property>
+             </widget>
+            </item>
+            <item>
+             <widget class="QPushButton" name="cname_select_all_btn">
+              <property name="toolTip">
+               <string>选择带有复选框的列</string>
+              </property>
+              <property name="text">
+               <string>全选</string>
+              </property>
+             </widget>
+            </item>
+            <item>
+             <widget class="QPushButton" name="cname_select_reverse_btn">
+              <property name="toolTip">
+               <string>选择带有复选框的列</string>
+              </property>
+              <property name="text">
+               <string>反选</string>
+              </property>
+             </widget>
+            </item>
+            <item>
+             <widget class="QPushButton" name="cname_save_btn">
+              <property name="toolTip">
+               <string>将选中的角色名称及翻译进行保存</string>
+              </property>
+              <property name="text">
+               <string>保存</string>
+              </property>
+             </widget>
+            </item>
+           </layout>
+          </item>
+          <item>
+           <widget class="QTableView" name="character_name_view">
+            <property name="horizontalScrollMode">
+             <enum>QAbstractItemView::ScrollPerItem</enum>
+            </property>
+            <property name="sortingEnabled">
+             <bool>true</bool>
+            </property>
+            <attribute name="horizontalHeaderCascadingSectionResizes">
+             <bool>true</bool>
+            </attribute>
+            <attribute name="horizontalHeaderStretchLastSection">
+             <bool>true</bool>
+            </attribute>
+           </widget>
+          </item>
+         </layout>
+        </widget>
+        <widget class="QWidget" name="general_file">
+         <attribute name="title">
+          <string>通用文件处理</string>
+         </attribute>
+         <layout class="QVBoxLayout" name="verticalLayout_5">
+          <item>
+           <layout class="QHBoxLayout" name="horizontalLayout_4">
+            <item>
+             <widget class="QComboBox" name="general_comboBox">
+              <item>
+               <property name="text">
+                <string>common.rpy</string>
+               </property>
+              </item>
+              <item>
+               <property name="text">
+                <string>screens.rpy</string>
+               </property>
+              </item>
+             </widget>
+            </item>
+            <item>
+             <widget class="QPushButton" name="general_read_file_btn">
+              <property name="toolTip">
+               <string>读取翻译目录下选定的翻译文件</string>
+              </property>
+              <property name="text">
+               <string>读取文件</string>
+              </property>
+             </widget>
+            </item>
+            <item>
+             <widget class="QPushButton" name="general_query_btn">
+              <property name="toolTip">
+               <string>从JSON文件中读取选中的项目翻译</string>
+              </property>
+              <property name="text">
+               <string>读取翻译</string>
+              </property>
+             </widget>
+            </item>
+            <item>
+             <widget class="QPushButton" name="general_change_btn">
+              <property name="toolTip">
+               <string>切换已翻译的显示</string>
+              </property>
+              <property name="text">
+               <string>隐藏已翻译</string>
+              </property>
+             </widget>
+            </item>
+            <item>
+             <widget class="QPushButton" name="general_export_btn">
+              <property name="toolTip">
+               <string>将未隐藏未翻译的项导出到粘贴板</string>
+              </property>
+              <property name="text">
+               <string>导出</string>
+              </property>
+             </widget>
+            </item>
+            <item>
+             <widget class="QPushButton" name="general_import_btn">
+              <property name="toolTip">
+               <string>从粘贴板导入JSON文本</string>
+              </property>
+              <property name="text">
+               <string>导入</string>
+              </property>
+             </widget>
+            </item>
+            <item>
+             <widget class="QPushButton" name="general_insert_btn">
+              <property name="toolTip">
+               <string>向JSON文件中存入选中的项目翻译</string>
+              </property>
+              <property name="text">
+               <string>存入翻译</string>
+              </property>
+             </widget>
+            </item>
+            <item>
+             <widget class="QPushButton" name="general_select_all_btn">
+              <property name="toolTip">
+               <string/>
+              </property>
+              <property name="text">
+               <string>全选</string>
+              </property>
+             </widget>
+            </item>
+            <item>
+             <widget class="QPushButton" name="general_select_reverse_btn">
+              <property name="toolTip">
+               <string/>
+              </property>
+              <property name="text">
+               <string>反选</string>
+              </property>
+             </widget>
+            </item>
+            <item>
+             <widget class="QPushButton" name="general_save_btn">
+              <property name="toolTip">
+               <string>将选中的项目进行保存</string>
+              </property>
+              <property name="text">
+               <string>保存</string>
+              </property>
+             </widget>
+            </item>
+           </layout>
+          </item>
+          <item>
+           <widget class="QTableView" name="general_file_view"/>
+          </item>
+         </layout>
+        </widget>
+        <widget class="QWidget" name="translate_tab">
+         <attribute name="title">
+          <string>翻译</string>
+         </attribute>
+         <layout class="QVBoxLayout" name="verticalLayout_7">
+          <item>
+           <layout class="QVBoxLayout" name="verticalLayout_4" stretch="0,0">
+            <property name="spacing">
+             <number>6</number>
+            </property>
+            <property name="sizeConstraint">
+             <enum>QLayout::SetDefaultConstraint</enum>
+            </property>
+            <item>
+             <layout class="QHBoxLayout" name="horizontalLayout_5">
+              <item>
+               <widget class="QPushButton" name="read_file_tree_btn">
+                <property name="toolTip">
+                 <string>读取翻译目录中rpy文件</string>
+                </property>
+                <property name="text">
+                 <string>读取文件</string>
+                </property>
+               </widget>
+              </item>
+              <item>
+               <widget class="QPushButton" name="tr_select_all_btn">
+                <property name="text">
+                 <string>全选</string>
+                </property>
+               </widget>
+              </item>
+              <item>
+               <widget class="QPushButton" name="tr_select_reverse_btn">
+                <property name="text">
+                 <string>反选</string>
+                </property>
+               </widget>
+              </item>
+              <item>
+               <widget class="QPushButton" name="tr_remove_dup_btn">
+                <property name="toolTip">
+                 <string>对翻译目录中所有RPY文件去除冲突的翻译，优先保留CharacterName.rpy中项</string>
+                </property>
+                <property name="text">
+                 <string>去除冲突项</string>
+                </property>
+               </widget>
+              </item>
+              <item>
+               <widget class="QPushButton" name="tr_extract_sentence_btn">
+                <property name="toolTip">
+                 <string>对选中的项进行提取JSON文件处理</string>
+                </property>
+                <property name="text">
+                 <string>提取句子</string>
+                </property>
+               </widget>
+              </item>
+              <item>
+               <layout class="QHBoxLayout" name="horizontalLayout_6">
+                <item>
+                 <widget class="QLabel" name="tr_context_label">
+                  <property name="text">
+                   <string>上下文</string>
+                  </property>
+                 </widget>
+                </item>
+                <item>
+                 <widget class="QSpinBox" name="tr_context_length_spinbox">
+                  <property name="toolTip">
+                   <string>大模型翻译时上下文长度</string>
+                  </property>
+                  <property name="maximum">
+                   <number>9</number>
+                  </property>
+                  <property name="value">
+                   <number>2</number>
+                  </property>
+                 </widget>
+                </item>
+                <item>
+                 <widget class="QCheckBox" name="tr_enable_replace_checkbox">
+                  <property name="toolTip">
+                   <string>选中后启用角色名称替换</string>
+                  </property>
+                  <property name="text">
+                   <string>启用替换</string>
+                  </property>
+                  <property name="checked">
+                   <bool>true</bool>
+                  </property>
+                 </widget>
+                </item>
+               </layout>
+              </item>
+              <item>
+               <layout class="QHBoxLayout" name="horizontalLayout_11">
+                <item>
+                 <widget class="QLabel" name="tr_model_label">
+                  <property name="sizePolicy">
+                   <sizepolicy hsizetype="Fixed" vsizetype="Preferred">
+                    <horstretch>0</horstretch>
+                    <verstretch>0</verstretch>
+                   </sizepolicy>
+                  </property>
+                  <property name="text">
+                   <string>模型</string>
+                  </property>
+                  <property name="alignment">
+                   <set>Qt::AlignCenter</set>
+                  </property>
+                 </widget>
+                </item>
+                <item>
+                 <widget class="QComboBox" name="tr_model_comboBox"/>
+                </item>
+               </layout>
+              </item>
+              <item>
+               <widget class="QPushButton" name="tr_begin_btn">
+                <property name="text">
+                 <string>开始翻译</string>
+                </property>
+               </widget>
+              </item>
+              <item>
+               <widget class="QPushButton" name="tr_api_begin_btn">
+                <property name="text">
+                 <string>开始API翻译</string>
+                </property>
+               </widget>
+              </item>
+              <item>
+               <widget class="QPushButton" name="tr_fill_missing_btn">
+                <property name="sizePolicy">
+                 <sizepolicy hsizetype="Fixed" vsizetype="Fixed">
+                  <horstretch>0</horstretch>
+                  <verstretch>0</verstretch>
+                 </sizepolicy>
+                </property>
+                <property name="toolTip">
+                 <string>补全API翻译后仍缺失的翻译</string>
+                </property>
+                <property name="text">
+                 <string>补全</string>
+                </property>
+               </widget>
+              </item>
+              <item>
+               <widget class="QPushButton" name="tr_serialize_btn">
+                <property name="toolTip">
+                 <string>将JSON文件序列化生成RPY文件</string>
+                </property>
+                <property name="text">
+                 <string>序列化翻译文件</string>
+                </property>
+               </widget>
+              </item>
+             </layout>
+            </item>
+            <item>
+             <widget class="QSplitter" name="splitter">
+              <property name="sizePolicy">
+               <sizepolicy hsizetype="Expanding" vsizetype="Expanding">
+                <horstretch>0</horstretch>
+                <verstretch>0</verstretch>
+               </sizepolicy>
+              </property>
+              <property name="orientation">
+               <enum>Qt::Horizontal</enum>
+              </property>
+              <property name="childrenCollapsible">
+               <bool>false</bool>
+              </property>
+              <widget class="QTreeView" name="file_tree_view">
+               <attribute name="headerCascadingSectionResizes">
+                <bool>true</bool>
+               </attribute>
+              </widget>
+              <widget class="QWidget" name="verticalLayoutWidget">
+               <layout class="QVBoxLayout" name="verticalLayout_6">
+                <item>
+                 <layout class="QHBoxLayout" name="horizontalLayout_7">
+                  <item>
+                   <widget class="QLabel" name="json_label">
+                    <property name="sizePolicy">
+                     <sizepolicy hsizetype="Preferred" vsizetype="Preferred">
+                      <horstretch>0</horstretch>
+                      <verstretch>0</verstretch>
+                     </sizepolicy>
+                    </property>
+                    <property name="text">
+                     <string>双击选择文件</string>
+                    </property>
+                   </widget>
+                  </item>
+                  <item>
+                   <widget class="QPushButton" name="json_read_selected_btn">
+                    <property name="text">
+                     <string>读取选中JSON</string>
+                    </property>
+                   </widget>
+                  </item>
+                  <item>
+                   <widget class="QPushButton" name="json_select_all_btn">
+                    <property name="text">
+                     <string>全选</string>
+                    </property>
+                   </widget>
+                  </item>
+                  <item>
+                   <widget class="QPushButton" name="json_select_reverse_btn">
+                    <property name="text">
+                     <string>反选</string>
+                    </property>
+                   </widget>
+                  </item>
+                  <item>
+                   <widget class="QPushButton" name="json_toggle_btn">
+                    <property name="text">
+                     <string>隐藏已匹配</string>
+                    </property>
+                   </widget>
+                  </item>
+                  <item>
+                   <widget class="QPushButton" name="json_replace_btn">
+                    <property name="text">
+                     <string>替换</string>
+                    </property>
+                   </widget>
+                  </item>
+                  <item>
+                   <widget class="QPushButton" name="json_export_btn">
+                    <property name="text">
+                     <string>导出</string>
+                    </property>
+                   </widget>
+                  </item>
+                  <item>
+                   <widget class="QPushButton" name="json_import_btn">
+                    <property name="text">
+                     <string>导入</string>
+                    </property>
+                   </widget>
+                  </item>
+                  <item>
+                   <widget class="QPushButton" name="json_save_btn">
+                    <property name="text">
+                     <string>保存</string>
+                    </property>
+                   </widget>
+                  </item>
+                 </layout>
+                </item>
+                <item>
+                 <widget class="QTableView" name="json_view"/>
+                </item>
+                <item>
+                 <layout class="QHBoxLayout" name="horizontalLayout_12">
+                  <item>
+                   <widget class="QLabel" name="json_search_type_label">
+                    <property name="text">
+                     <string>类型</string>
+                    </property>
+                   </widget>
+                  </item>
+                  <item>
+                   <widget class="QComboBox" name="json_search_combo">
+                    <item>
+                     <property name="text">
+                      <string>内容</string>
+                     </property>
+                    </item>
+                    <item>
+                     <property name="text">
+                      <string>标识符</string>
+                     </property>
+                    </item>
+                   </widget>
+                  </item>
+                  <item>
+                   <widget class="QCheckBox" name="json_search_regex_checkbox">
+                    <property name="text">
+                     <string>正则</string>
+                    </property>
+                   </widget>
+                  </item>
+                  <item>
+                   <widget class="QCheckBox" name="json_case_sensitive_checkbox">
+                    <property name="text">
+                     <string>大小写</string>
+                    </property>
+                   </widget>
+                  </item>
+                  <item>
+                   <widget class="QLabel" name="json_search_original_label">
+                    <property name="text">
+                     <string>查找原文</string>
+                    </property>
+                   </widget>
+                  </item>
+                  <item>
+                   <widget class="QLineEdit" name="json_search_original_edit"/>
+                  </item>
+                  <item>
+                   <widget class="QCheckBox" name="json_search_original_positive_checkbox">
+                    <property name="text">
+                     <string>包含</string>
+                    </property>
+                    <property name="checked">
+                     <bool>true</bool>
+                    </property>
+                   </widget>
+                  </item>
+                  <item>
+                   <widget class="QLabel" name="json_search_trans_label">
+                    <property name="text">
+                     <string>查找译文</string>
+                    </property>
+                   </widget>
+                  </item>
+                  <item>
+                   <widget class="QLineEdit" name="json_search_trans_edit"/>
+                  </item>
+                  <item>
+                   <widget class="QCheckBox" name="json_search_trans_positive_checkbox">
+                    <property name="text">
+                     <string>包含</string>
+                    </property>
+                    <property name="checked">
+                     <bool>true</bool>
+                    </property>
+                   </widget>
+                  </item>
+                  <item>
+                   <widget class="QLabel" name="json_replace_label">
+                    <property name="text">
+                     <string>替换</string>
+                    </property>
+                   </widget>
+                  </item>
+                  <item>
+                   <widget class="QLineEdit" name="json_replace_edit"/>
+                  </item>
+                  <item>
+                   <widget class="QCheckBox" name="json_show_only_matched_checkbox">
+                    <property name="toolTip">
+                     <string>选中后查找将只显示匹配项</string>
+                    </property>
+                    <property name="text">
+                     <string/>
+                    </property>
+                    <property name="checked">
+                     <bool>false</bool>
+                    </property>
+                   </widget>
+                  </item>
+                  <item>
+                   <widget class="QPushButton" name="json_search_btn">
+                    <property name="text">
+                     <string>查找</string>
+                    </property>
+                   </widget>
+                  </item>
+                  <item>
+                   <widget class="QPushButton" name="json_search_replace_btn">
+                    <property name="text">
+                     <string>替换</string>
+                    </property>
+                   </widget>
+                  </item>
+                  <item>
+                   <widget class="QPushButton" name="json_search_replace_all_btn">
+                    <property name="text">
+                     <string>替换全部</string>
+                    </property>
+                   </widget>
+                  </item>
+                  <item>
+                   <widget class="QPushButton" name="json_prev_btn">
+                    <property name="text">
+                     <string>上一个</string>
+                    </property>
+                   </widget>
+                  </item>
+                  <item>
+                   <widget class="QPushButton" name="json_next_btn">
+                    <property name="text">
+                     <string>下一个</string>
+                    </property>
+                   </widget>
+                  </item>
+                  <item>
+                   <widget class="QLabel" name="json_matched_label">
+                    <property name="text">
+                     <string>匹配项</string>
+                    </property>
+                   </widget>
+                  </item>
+                 </layout>
+                </item>
+               </layout>
+              </widget>
+             </widget>
+            </item>
+           </layout>
+          </item>
+         </layout>
+        </widget>
+        <widget class="QWidget" name="tab_font">
+         <attribute name="title">
+          <string>字体</string>
+         </attribute>
+         <layout class="QVBoxLayout" name="verticalLayout_8">
+          <item>
+           <layout class="QHBoxLayout" name="horizontalLayout_8">
+            <item>
+             <widget class="QLabel" name="label_font_preset">
+              <property name="sizePolicy">
+               <sizepolicy hsizetype="Fixed" vsizetype="Preferred">
+                <horstretch>0</horstretch>
+                <verstretch>0</verstretch>
+               </sizepolicy>
+              </property>
+              <property name="text">
+               <string>字体预设</string>
+              </property>
+             </widget>
+            </item>
+            <item>
+             <widget class="QComboBox" name="comboBox_font_preset"/>
+            </item>
+            <item>
+             <widget class="QPushButton" name="btn_font_save_preset">
+              <property name="text">
+               <string>保存字体预设</string>
+              </property>
+             </widget>
+            </item>
+            <item>
+             <widget class="QPushButton" name="btn_font_delete_preset">
+              <property name="text">
+               <string>删除字体预设</string>
+              </property>
+             </widget>
+            </item>
+            <item>
+             <widget class="QPushButton" name="btn_font_set">
+              <property name="toolTip">
+               <string>根据选择的字体复制到翻译目录并生成RPY配置文件</string>
+              </property>
+              <property name="text">
+               <string>设置字体</string>
+              </property>
+             </widget>
+            </item>
+            <item>
+             <widget class="QPushButton" name="btn_font_clean_tl_path">
+              <property name="toolTip">
+               <string>清除翻译目录下JSON文件</string>
+              </property>
+              <property name="text">
+               <string>清理目录</string>
+              </property>
+             </widget>
+            </item>
+            <item>
+             <widget class="QPushButton" name="btn_font_replace_source">
+              <property name="toolTip">
+               <string>强制替换源文件中的字体字符串，当设置字体没有全部生效时备用</string>
+              </property>
+              <property name="text">
+               <string>替换源文件中字体</string>
+              </property>
+             </widget>
+            </item>
+           </layout>
+          </item>
+         </layout>
+        </widget>
+        <widget class="QWidget" name="pack_tab">
+         <attribute name="title">
+          <string>打包</string>
+         </attribute>
+         <layout class="QVBoxLayout" name="verticalLayout_9">
+          <item>
+           <layout class="QHBoxLayout" name="horizontalLayout_9">
+            <item>
+             <widget class="QLabel" name="pack_name_label">
+              <property name="text">
+               <string>打包文件名</string>
+              </property>
+              <property name="alignment">
+               <set>Qt::AlignCenter</set>
+              </property>
+             </widget>
+            </item>
+            <item>
+             <widget class="QLineEdit" name="pack_name_line_edit">
+              <property name="sizePolicy">
+               <sizepolicy hsizetype="Fixed" vsizetype="Fixed">
+                <horstretch>0</horstretch>
+                <verstretch>0</verstretch>
+               </sizepolicy>
+              </property>
+              <property name="placeholderText">
+               <string>archive</string>
+              </property>
+             </widget>
+            </item>
+            <item>
+             <widget class="QPushButton" name="pack_read_file_btn">
+              <property name="text">
+               <string>读取文件</string>
+              </property>
+             </widget>
+            </item>
+            <item>
+             <widget class="QPushButton" name="pack_select_all_btn">
+              <property name="text">
+               <string>全选</string>
+              </property>
+             </widget>
+            </item>
+            <item>
+             <widget class="QPushButton" name="pack_select_reverse_btn">
+              <property name="text">
+               <string>反选</string>
+              </property>
+             </widget>
+            </item>
+            <item>
+             <widget class="QPushButton" name="pack_btn">
+              <property name="text">
+               <string>打包游戏文件</string>
+              </property>
+             </widget>
+            </item>
+            <item>
+             <widget class="QPushButton" name="pack_remove_btn">
+              <property name="text">
+               <string>清除文件</string>
+              </property>
+             </widget>
+            </item>
+           </layout>
+          </item>
+          <item>
+           <widget class="QTableView" name="pack_item_view"/>
+          </item>
+         </layout>
+        </widget>
+        <widget class="QWidget" name="setting_tab">
+         <attribute name="title">
+          <string>设置</string>
+         </attribute>
+         <layout class="QVBoxLayout" name="verticalLayout_10">
+          <item>
+           <layout class="QFormLayout" name="formLayout_2">
+            <item row="3" column="0">
+             <widget class="QLabel" name="max_items_per_group_label">
+              <property name="text">
+               <string>导出翻译提示词时每组的数量</string>
+              </property>
+             </widget>
+            </item>
+            <item row="3" column="1">
+             <widget class="QSpinBox" name="max_items_per_group_spinBox">
+              <property name="minimum">
+               <number>1</number>
+              </property>
+              <property name="maximum">
+               <number>200</number>
+              </property>
+              <property name="singleStep">
+               <number>10</number>
+              </property>
+              <property name="value">
+               <number>30</number>
+              </property>
+             </widget>
+            </item>
+            <item row="4" column="0">
+             <widget class="QLabel" name="export_cname_prefix_label">
+              <property name="text">
+               <string>导出角色名称提示词前缀</string>
+              </property>
+             </widget>
+            </item>
+            <item row="4" column="1">
+             <widget class="QLineEdit" name="export_cname_prefix_edit">
+              <property name="placeholderText">
+               <string/>
+              </property>
+             </widget>
+            </item>
+            <item row="5" column="0">
+             <widget class="QLabel" name="export_ui_prefix_label">
+              <property name="text">
+               <string>导出界面元素提示词前缀</string>
+              </property>
+             </widget>
+            </item>
+            <item row="5" column="1">
+             <widget class="QLineEdit" name="export_ui_prefix_edit">
+              <property name="placeholderText">
+               <string/>
+              </property>
+             </widget>
+            </item>
+            <item row="6" column="0">
+             <widget class="QLabel" name="export_json_prefix_label">
+              <property name="text">
+               <string>导出翻译项提示词前缀</string>
+              </property>
+             </widget>
+            </item>
+            <item row="6" column="1">
+             <widget class="QPlainTextEdit" name="export_json_prefix_edit">
+              <property name="plainText">
+               <string/>
+              </property>
+              <property name="placeholderText">
+               <string/>
+              </property>
+             </widget>
+            </item>
+            <item row="7" column="0">
+             <widget class="QLabel" name="api_url_label">
+              <property name="text">
+               <string>API URL</string>
+              </property>
+             </widget>
+            </item>
+            <item row="7" column="1">
+             <widget class="QLineEdit" name="api_url_edit"/>
+            </item>
+            <item row="8" column="0">
+             <widget class="QLabel" name="api_key_label">
+              <property name="text">
+               <string>API Key</string>
+              </property>
+             </widget>
+            </item>
+            <item row="8" column="1">
+             <widget class="QLineEdit" name="api_key_edit"/>
+            </item>
+            <item row="9" column="0">
+             <widget class="QLabel" name="api_model_label">
+              <property name="text">
+               <string>API 模型名称</string>
+              </property>
+             </widget>
+            </item>
+            <item row="9" column="1">
+             <widget class="QLineEdit" name="api_model_edit"/>
+            </item>
+            <item row="10" column="0">
+             <widget class="QLabel" name="api_max_worker_label">
+              <property name="text">
+               <string>API 最大并发数</string>
+              </property>
+             </widget>
+            </item>
+            <item row="10" column="1">
+             <widget class="QSpinBox" name="api_max_worker_spinBox">
+              <property name="minimum">
+               <number>1</number>
+              </property>
+              <property name="maximum">
+               <number>32</number>
+              </property>
+             </widget>
+            </item>
+            <item row="11" column="0">
+             <widget class="QLabel" name="api_system_prompt_label">
+              <property name="text">
+               <string>API 系统提示词</string>
+              </property>
+             </widget>
+            </item>
+            <item row="11" column="1">
+             <widget class="QPlainTextEdit" name="api_system_prompt_edit"/>
+            </item>
+            <item row="0" column="0">
+             <widget class="QLabel" name="custom_extract_type_label">
+              <property name="text">
+               <string>全范围提取字符串类型排除</string>
+              </property>
+             </widget>
+            </item>
+            <item row="0" column="1">
+             <widget class="QLineEdit" name="custom_extract_type_edit"/>
+            </item>
+            <item row="1" column="0">
+             <widget class="QLabel" name="custom_extract_prefix_label">
+              <property name="text">
+               <string>全范围提取字符串前缀排除</string>
+              </property>
+             </widget>
+            </item>
+            <item row="1" column="1">
+             <widget class="QLineEdit" name="custom_extract_prefix_edit"/>
+            </item>
+            <item row="2" column="0">
+             <widget class="QLabel" name="custom_extract_suffix_label">
+              <property name="text">
+               <string>全范围提取字符串后缀排除</string>
+              </property>
+             </widget>
+            </item>
+            <item row="2" column="1">
+             <widget class="QLineEdit" name="custom_extract_suffix_edit"/>
+            </item>
+           </layout>
+          </item>
+         </layout>
+        </widget>
+       </widget>
+      </item>
+     </layout>
+    </item>
+   </layout>
+  </widget>
+  <widget class="QMenuBar" name="menubar">
+   <property name="geometry">
+    <rect>
+     <x>0</x>
+     <y>0</y>
+     <width>1401</width>
+     <height>22</height>
+    </rect>
+   </property>
+   <property name="defaultUp">
+    <bool>false</bool>
+   </property>
+   <widget class="QMenu" name="menu">
+    <property name="title">
+     <string>窗口</string>
+    </property>
+    <addaction name="open_logwindow_action"/>
+    <addaction name="open_data_edit_window_action"/>
+    <addaction name="open_style_edit_window_action"/>
+   </widget>
+   <widget class="QMenu" name="menu_other">
+    <property name="title">
+     <string>杂项</string>
+    </property>
+    <addaction name="open_mirror_trans_action"/>
+    <addaction name="restore_origin_trans_action"/>
+   </widget>
+   <addaction name="menu"/>
+   <addaction name="menu_other"/>
+  </widget>
+  <action name="open_logwindow_action">
+   <property name="text">
+    <string>打开日志窗口</string>
+   </property>
+   <property name="shortcut">
+    <string>Ctrl+1</string>
+   </property>
+  </action>
+  <action name="open_data_edit_window_action">
+   <property name="text">
+    <string>打开数据编辑窗口</string>
+   </property>
+   <property name="shortcut">
+    <string>Ctrl+2</string>
+   </property>
+  </action>
+  <action name="open_style_edit_window_action">
+   <property name="text">
+    <string>打开样式编辑窗口</string>
+   </property>
+   <property name="shortcut">
+    <string>Ctrl+3</string>
+   </property>
+  </action>
+  <action name="open_mirror_trans_action">
+   <property name="text">
+    <string>打开对照翻译</string>
+   </property>
+   <property name="shortcut">
+    <string>Ctrl+Q</string>
+   </property>
+  </action>
+  <action name="restore_origin_trans_action">
+   <property name="text">
+    <string>恢复原始翻译</string>
+   </property>
+   <property name="shortcut">
+    <string>Ctrl+E</string>
+   </property>
+  </action>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>
